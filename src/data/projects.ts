@@ -130,6 +130,33 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "whismur",
+    name: "Whismur",
+    description:
+      "Private audio and video transcription on your own GPU or iPhone, with AI summaries, mind maps, and chat.",
+    href: "https://whismur.carmel.works",
+    icon: "/icons/whismur.png",
+    screenshot: "/screenshots/whismur-light.webp",
+    screenshotDark: "/screenshots/whismur-dark.webp",
+    screenshotAlt: "Whismur web app showing an audio player and timestamped transcript with AI tabs",
+    accent: "#633cb4",
+    accentDark: "#b598f2",
+    status: "beta",
+    categories: ["Self-hosted", "AI", "Mobile"],
+    platforms: ["Web", "Docker", "iOS", "iPadOS"],
+    links: [
+      { label: "whismur.carmel.works", href: "https://whismur.carmel.works" },
+      {
+        label: "TestFlight",
+        href: "https://testflight.apple.com/join/Sr8vSe5b",
+      },
+      {
+        label: "GitHub",
+        href: "https://github.com/mudkipme/whismur",
+      },
+    ],
+  },
 ];
 
 export function getFilterCategories(items: Project[] = projects): string[] {
