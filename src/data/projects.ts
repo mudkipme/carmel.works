@@ -66,14 +66,14 @@ export const projects: Project[] = [
     screenshotAlt: "KizunaShelf desktop app showing upcoming releases and Watching Anime shelf",
     accent: "#e85942",
     accentDark: "#ff7e67",
-    status: "beta",
+    status: "active",
     categories: ["Self-hosted", "Media", "Desktop", "Mobile"],
     platforms: ["iOS", "macOS", "Linux", "Windows", "Web"],
     links: [
       { label: "kizunashelf.app", href: "https://kizunashelf.app" },
       {
-        label: "TestFlight",
-        href: "https://testflight.apple.com/join/hE7k3sWd",
+        label: "App Store",
+        href: "https://apps.apple.com/app/kizunashelf/id6780941069",
       },
       {
         label: "GitHub",
