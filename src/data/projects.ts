@@ -82,6 +82,33 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "whismur",
+    name: "Whismur",
+    description:
+      "Private audio and video transcription on your own GPU, Mac, or iPhone, with AI summaries, mind maps, and chat.",
+    href: "https://whismur.carmel.works",
+    icon: "/icons/whismur.png",
+    screenshot: "/screenshots/whismur-light.webp",
+    screenshotDark: "/screenshots/whismur-dark.webp",
+    screenshotAlt: "Whismur web app showing an audio player and timestamped transcript with AI tabs",
+    accent: "#633cb4",
+    accentDark: "#b598f2",
+    status: "active",
+    categories: ["Self-hosted", "AI", "Desktop", "Mobile"],
+    platforms: ["iOS", "iPadOS", "macOS", "Web", "Docker"],
+    links: [
+      { label: "whismur.carmel.works", href: "https://whismur.carmel.works" },
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/app/whismur-recorder-ai-notes/id6807123741",
+      },
+      {
+        label: "GitHub",
+        href: "https://github.com/mudkipme/whismur",
+      },
+    ],
+  },
+  {
     slug: "carmel-agent",
     name: "Carmel Agent",
     description:
@@ -127,33 +154,6 @@ export const projects: Project[] = [
       {
         label: "GitHub",
         href: "https://github.com/mudkipme/maibooru",
-      },
-    ],
-  },
-  {
-    slug: "whismur",
-    name: "Whismur",
-    description:
-      "Private audio and video transcription on your own GPU or iPhone, with AI summaries, mind maps, and chat.",
-    href: "https://whismur.carmel.works",
-    icon: "/icons/whismur.png",
-    screenshot: "/screenshots/whismur-light.webp",
-    screenshotDark: "/screenshots/whismur-dark.webp",
-    screenshotAlt: "Whismur web app showing an audio player and timestamped transcript with AI tabs",
-    accent: "#633cb4",
-    accentDark: "#b598f2",
-    status: "beta",
-    categories: ["Self-hosted", "AI", "Mobile"],
-    platforms: ["Web", "Docker", "iOS", "iPadOS"],
-    links: [
-      { label: "whismur.carmel.works", href: "https://whismur.carmel.works" },
-      {
-        label: "TestFlight",
-        href: "https://testflight.apple.com/join/Sr8vSe5b",
-      },
-      {
-        label: "GitHub",
-        href: "https://github.com/mudkipme/whismur",
       },
     ],
   },
